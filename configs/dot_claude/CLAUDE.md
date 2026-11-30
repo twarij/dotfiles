@@ -24,6 +24,10 @@ Personal preferences for Claude Code across all projects.
 - `/creator:create-ref-sheet` — design concept sheet prompt for AI video preproduction (Stage 1)
 - `/creator:create-storyboard` — storyboard prompts for AI video production (Stage 2)
 
+**System** (`/sys:*`, Windows only)
+
+- `/sys:uninstall` — clean-uninstall Windows software: official uninstaller, leftover scan, quarantine instead of hard delete, verify
+
 **Plugins** (installed via Claude Code marketplace)
 
 - [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) — coding principles

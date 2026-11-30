@@ -12,5 +12,6 @@
 Documents
 .claude/statusline-command.ps1
 .claude/cpm.ps1
+.claude/commands/sys
 .chezmoiscripts/setup.ps1
 {{ end }}
